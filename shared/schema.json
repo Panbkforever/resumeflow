@@ -1,0 +1,101 @@
+{
+  "basic": {
+    "label": "基本信息",
+    "repeatable": false,
+    "fields": {
+      "full_name": "姓名",
+      "phone": "手机号码",
+      "email": "邮箱",
+      "birth_date": "出生日期",
+      "gender": "性别",
+      "city": "现居城市",
+      "address": "详细地址",
+      "homepage": "个人主页"
+    }
+  },
+  "education": {
+    "label": "教育经历",
+    "repeatable": true,
+    "fields": {
+      "school": "学校名称",
+      "degree": "学历",
+      "major": "专业",
+      "start_date": "开始时间",
+      "end_date": "结束时间",
+      "description": "教育经历补充"
+    }
+  },
+  "experience": {
+    "label": "工作 / 实习",
+    "repeatable": true,
+    "fields": {
+      "company": "公司名称",
+      "position": "职位名称",
+      "start_date": "开始时间",
+      "end_date": "结束时间",
+      "description": "工作内容"
+    }
+  },
+  "projects": {
+    "label": "项目经历",
+    "repeatable": true,
+    "fields": {
+      "name": "项目名称",
+      "role": "担任角色",
+      "start_date": "开始时间",
+      "end_date": "结束时间",
+      "url": "项目链接",
+      "description": "项目描述"
+    }
+  },
+  "publications": {
+    "label": "论文发表",
+    "repeatable": true,
+    "fields": {
+      "title": "论文名称",
+      "venue": "期刊 / 会议",
+      "authors": "作者",
+      "date": "发表日期",
+      "url": "论文链接",
+      "description": "论文说明",
+      "status": "发表状态"
+    }
+  },
+  "awards": {
+    "label": "竞赛 / 荣誉",
+    "repeatable": true,
+    "fields": {
+      "title": "奖项名称",
+      "organizer": "主办单位",
+      "date": "获奖日期",
+      "description": "奖项说明"
+    }
+  },
+  "preferences": {
+    "label": "求职偏好",
+    "repeatable": false,
+    "fields": {
+      "expected_city": "期望城市",
+      "arrival_date": "到岗时间",
+      "salary": "期望薪资",
+      "work_authorization": "工作资格"
+    }
+  },
+  "answers": {
+    "label": "常见问答",
+    "repeatable": false,
+    "fields": {
+      "self_evaluation": "自我评价",
+      "hobbies": "兴趣爱好",
+      "motivation": "应聘动机"
+    }
+  },
+  "skills": {
+    "label": "技能 / 证书",
+    "repeatable": false,
+    "fields": {
+      "technical_skills": "专业技能",
+      "certifications": "语言 / 资格证书"
+    }
+  }
+}

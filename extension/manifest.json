@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "简历随行 · 求职填表助手",
+  "description": "使用已确认的个人档案填写当前招聘表单，缺失信息留空，填写后回读校验。",
+  "version": "0.2.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "action": {"default_title": "打开简历随行"},
+  "background": {"service_worker": "background.js"},
+  "side_panel": {"default_path": "panel.html"},
+  "icons": {"16":"icon16.png","48":"icon48.png","128":"icon128.png"},
+  "content_security_policy": {"extension_pages":"script-src 'self'; object-src 'self'"}
+}
